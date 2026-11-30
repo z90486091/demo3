@@ -1,0 +1,1 @@
+module.exports={getPonytailInstructions:e=>({lite:"Ponytail Lite: simple.",full:"Ponytail Full: senior dev.",ultra:"Ponytail Ultra: lazy senior."}[e]||"Ponytail Full")};

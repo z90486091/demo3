@@ -1,0 +1,2 @@
+description = "Ponytail lazy mode"
+prompt = "ponytail {{args}}"
